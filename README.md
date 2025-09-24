@@ -25,30 +25,30 @@ Aqui você encontra meus principais projetos, tecnologias que domino, experiênc
 - N8N (integrações e automações em projetos)
 
 ## 📁 Estrutura do Projeto
-├── index.html 
-├── styles.css 
-├── scripts.js 
-├── assets/ 
-│ ├── Lucas-Avatar.png 
-│ ├── Hero-video.mp4 
-│ ├── logo-html-5.png 
-│ ├── logo-css-3.png 
-│ ├── logo-javascript.png 
-│ ├── logo-react-1024.png 
-│ ├── Tailwind.png 
-│ ├── N8N-logo.png 
-│ ├── git-2.png 
-│ ├── github-2.png 
-│ ├── chat-gpt.png 
-│ ├── MLS-antes.png 
-│ ├── MLS-depois.png 
-│ ├── DixCRED-antes.png 
-│ ├── DixCRED-depois.png 
-│ ├── N8N - MLS.png 
-│ ├── N8N-DixCRED.png 
-│ ├── Academia - FitMax.png 
-│ ├── Barbearia - Barber Classic.png 
-│ ├── N8N - captação.png
+├── index.html <br> 
+├── styles.css <br> 
+├── scripts.js <br> 
+├── assets/ <br> 
+│ ├── Lucas-Avatar.png <br> 
+│ ├── Hero-video.mp4 <br> 
+│ ├── logo-html-5.png <br> 
+│ ├── logo-css-3.png <br> 
+│ ├── logo-javascript.png <br> 
+│ ├── logo-react-1024.png <br> 
+│ ├── Tailwind.png <br> 
+│ ├── N8N-logo.png <br> 
+│ ├── git-2.png <br> 
+│ ├── github-2.png <br> 
+│ ├── chat-gpt.png <br> 
+│ ├── MLS-antes.png <br> 
+│ ├── MLS-depois.png <br> 
+│ ├── DixCRED-antes.png <br> 
+│ ├── DixCRED-depois.png <br> 
+│ ├── N8N - MLS.png <br> 
+│ ├── N8N-DixCRED.png <br> 
+│ ├── Academia - FitMax.png <br> 
+│ ├── Barbearia - Barber Classic.png <br> 
+│ ├── N8N - captação.png <br> 
 
 ## 🚀 Como usar
 
@@ -72,5 +72,6 @@ Desenvolvido por **Lucas Albuquerque**
 [LinkedIn](https://www.linkedin.com/in/lucas-albuquerque-sousa/) | [GitHub](https://github.com/LucasAlbuquerquesousa) | [Instagram](https://www.instagram.com/lucas.albuu)
 
 ---
+
 
 Se quiser adaptar ou expandir para outros projetos, basta ajustar as seções e adicionar novos cards!
